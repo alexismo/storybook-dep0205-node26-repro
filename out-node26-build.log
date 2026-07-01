@@ -1,0 +1,113 @@
+
+[90m┌[39m  Building storybook v10.4.6
+[90m│[39m
+[32m◇[39m  Cleaning outputDir: [36mstorybook-static[39m
+[90m│[39m
+[32m◇[39m  Loading presets
+[90m│[39m
+[32m◇[39m  Building manager..
+(node:11274) [DEP0205] DeprecationWarning: `module.register()` is deprecated. Use `module.registerHooks()` instead.
+    at node:internal/util:129:11
+    at register (node:internal/modules/esm/loader:969:3)
+    at importModule (file:///Users/morina/code/storybook-issue-test/node_modules/storybook/dist/_node-chunks/chunk-ZDS4FBCU.js:732:5)
+    at loadMainConfig (file:///Users/morina/code/storybook-issue-test/node_modules/storybook/dist/_node-chunks/chunk-6U2XPXR7.js:10094:18)
+    at async buildStaticStandalone (file:///Users/morina/code/storybook-issue-test/node_modules/storybook/dist/core-server/index.js:9568:16)
+    at async withTelemetry (file:///Users/morina/code/storybook-issue-test/node_modules/storybook/dist/_node-chunks/chunk-G7NXW2C2.js:650:12)
+    at async build (file:///Users/morina/code/storybook-issue-test/node_modules/storybook/dist/bin/core.js:2679:3)
+    at async _Command.<anonymous> (file:///Users/morina/code/storybook-issue-test/node_modules/storybook/dist/bin/core.js:2823:7)
+[90m│[39m
+[34m●[39m  Building preview..
+[90m│[39m  [43mVite[49m [36mvite v8.1.2 [32mbuilding client environment for production...[36m[39m
+[2Ktransforming...✓ 174 modules transformed.
+rendering chunks...
+computing gzip size...
+[90m│[39m  [43mVite[49m storybook-static/assets/context-C0qIqeS4.png
+[90m│[39m  6.11 kB
+[90m│[39m  storybook-static/assets/styling-Bk6zjRzU.png
+[90m│[39m  7.23 kB
+[90m│[39m  storybook-static/iframe.html
+[90m│[39m  18.88 kB │ gzip:   5.26 kB
+[90m│[39m  storybook-static/assets/docs---vsFbMi.png
+[90m│[39m  27.87 kB
+[90m│[39m  storybook-static/assets/share-DGA-UcQf.png
+[90m│[39m  40.76 kB
+[90m│[39m  storybook-static/assets/accessibility-W_h2acOZ.png
+[90m│[39m  42.33 kB
+[90m│[39m  storybook-static/assets/figma-plugin-CH2hELiO.png
+[90m│[39m  44.24 kB
+[90m│[39m  storybook-static/assets/theming-D6WJLNoW.png
+[90m│[39m  44.37 kB
+[90m│[39m  storybook-static/assets/testing-cbzR9l9r.png
+[90m│[39m  49.31 kB
+[90m│[39m  storybook-static/assets/addon-library-BWUCAmyN.png
+[90m│[39m  467.36 kB
+[90m│[39m  storybook-static/assets/Header-CzZBVs_w.css
+[90m│[39m  0.50 kB │ gzip:   0.29 kB
+[90m│[39m  storybook-static/assets/Button-C9QAnAgh.css
+[90m│[39m  0.51 kB │ gzip:   0.28 kB
+[90m│[39m  storybook-static/assets/Page-R7v0XIE6.css
+[90m│[39m  0.91 kB │ gzip:   0.39 kB
+[90m│[39m  storybook-static/assets/chunk-242VQQM5-D-yHP0Be.js
+[90m│[39m  0.22 kB │ gzip:   0.19 kB
+[90m│[39m  storybook-static/assets/formatter-L2YTDE3Q-2xdykDkH.js
+[90m│[39m  0.27 kB │ gzip:   0.22 kB
+[90m│[39m  storybook-static/assets/jsx-runtime-DqZldVDK.js
+[90m│[39m  0.43 kB │ gzip:   0.30 kB
+[90m│[39m  storybook-static/assets/Header.stories-DeWFolft.js
+[90m│[39m  0.73 kB │ gzip:   0.41 kB
+[90m│[39m  storybook-static/assets/Button.stories-BJcfCLca.js
+[90m│[39m  1.26 kB │ gzip:   0.51 kB
+[90m│[39m  storybook-static/assets/Button-BeoBOPUj.js
+[90m│[39m  1.36 kB │ gzip:   0.67 kB
+[90m│[39m  storybook-static/assets/DocsRenderer-JROSPFPF-B7NMYq1J.js
+[90m│[39m  1.46 kB │ gzip:   0.81 kB
+[90m│[39m  storybook-static/assets/Header-CJOdRKmH.js
+[90m│[39m  2.01 kB │ gzip:   0.87 kB
+[90m│[39m  storybook-static/assets/preload-helper-CT_b8DTk.js
+[90m│[39m  2.46 kB │ gzip:   1.29 kB
+[90m│[39m  storybook-static/assets/react-dom-fIBchWaP.js
+[90m│[39m  3.58 kB │ gzip:   1.36 kB
+[90m│[39m  storybook-static/assets/Page.stories-ROiiy8zW.js
+[90m│[39m  3.63 kB │ gzip:   1.58 kB
+[90m│[39m  storybook-static/assets/chunk-3LY4VQVK-CFvVdfpi.js
+[90m│[39m  4.03 kB │ gzip:   1.71 kB
+[90m│[39m  storybook-static/assets/chunk-LITCR56V-Dh4DEEew.js
+[90m│[39m  22.01 kB │ gzip:   7.32 kB
+[90m│[39m  storybook-static/assets/Configure-Co8yr4nu.js
+[90m│[39m  26.86 kB │ gzip:  11.30 kB
+[90m│[39m  storybook-static/vite-inject-mocker-entry.js
+[90m│[39m  27.81 kB │ gzip:   9.63 kB
+[90m│[39m  storybook-static/assets/matchers-JIUQ3HVY-CceuH5Qy.js
+[90m│[39m  28.76 kB │ gzip:   9.66 kB
+[90m│[39m  storybook-static/assets/Color-KMSTOMOX-BCyutKih.js
+[90m│[39m  30.88 kB │ gzip:  11.59 kB
+[90m│[39m  storybook-static/assets/WithTooltip-7X4HQR7L-BTwpkG-y.js
+[90m│[39m  33.24 kB │ gzip:  11.68 kB
+[90m│[39m  storybook-static/assets/theming-Ci67Car5.js
+[90m│[39m  55.32 kB │ gzip:  21.38 kB
+[90m│[39m  storybook-static/assets/syntaxhighlighter-RTCFPKCB-CqpEqbe8.js
+[90m│[39m  76.52 kB │ gzip:  27.55 kB
+[90m│[39m  storybook-static/assets/react-18-pPc2c9B9.js
+[90m│[39m  179.12 kB │ gzip:  56.69 kB
+[90m│[39m  storybook-static/assets/axe-BWhf8Izq.js
+[90m│[39m  579.49 kB │ gzip: 158.46 kB
+[90m│[39m  storybook-static/assets/blocks-BMx-SCA7.js
+[90m│[39m  735.79 kB │ gzip: 233.60 kB
+[90m│[39m  storybook-static/assets/iframe-Fr5nJfFD.js
+[90m│[39m  1,087.07 kB │ gzip: 307.36 kB
+
+[90m│[39m
+[33m▲[39m  [43mVite[49m [33m[plugin builtin:vite-reporter]
+[90m│[39m  (!) Some chunks are larger than 500 kB after minification. Consider:
+[90m│[39m  - Using dynamic import() to code-split the application
+[90m│[39m  - Use build.rolldownOptions.output.codeSplitting to improve chunking:
+[90m│[39m  ]8;;https://rolldown.rs/reference/OutputOptions.codeSplittinghttps://rolldown.rs/reference/OutputOptions.codeSplitting]8;;
+[90m│[39m  - Adjust chunk size limit for this warning via
+[90m│[39m  build.chunkSizeWarningLimit.[39m
+[90m│[39m  [43mVite[49m [32m✓ built in 759ms[39m
+[90m│[39m
+[32m◇[39m  Output directory:
+[90m│[39m  /Users/morina/code/storybook-issue-test/storybook-static
+[90m│[39m
+[90m└[39m  Storybook build completed successfully
+

@@ -1,0 +1,9 @@
+node_modules/
+storybook-static/
+debug-storybook.log
+out-node24-build.log
+out-node25-build.log
+run-test.sh
+sb-bug.yml
+.claude/
+*.local
